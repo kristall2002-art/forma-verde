@@ -24,7 +24,7 @@ nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 22px;border-radius:14px;background:var(--g);color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
 .btn.ghost{background:none;color:var(--g);border:1.5px solid var(--g)}
 header .btn{height:40px;padding:0 16px;font-size:14px}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 40px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:40px}
 .hero h1{font-size:clamp(38px,5.4vw,62px)}
 .hero p{color:var(--mut);font-size:18px;margin-top:16px;max-width:520px}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
@@ -72,8 +72,8 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--g);font-weight:600;text-decoration:none}
 .nb{white-space:nowrap}
 @media (max-width:860px){
- nav{display:none} header .btn{margin-left:auto}
- .hero{grid-template-columns:1fr;gap:28px;padding:28px 0 20px} .hero .pic{order:-1;aspect-ratio:4/3.4}
+ nav{display:none} header .btn{margin-left:auto} header .lg{display:none} .logo b{font-size:18px;letter-spacing:.12em}
+ .hero{grid-template-columns:1fr;gap:28px;padding-top:24px;padding-bottom:20px} .hero .pic{order:-1;aspect-ratio:4/3.4}
  .grid{grid-template-columns:1fr 1fr;gap:12px} .card h3{font-size:20px} .card .bd{padding:12px} .pr{font-size:16px} .card .btn{height:40px;font-size:13.5px;padding:0 8px}
  .steps,.dl{grid-template-columns:1fr} .about{grid-template-columns:1fr;text-align:center;padding:26px 20px;gap:18px} .about img{margin:0 auto;width:150px;height:150px}
  section{padding:40px 0} .seg{display:flex} .seg button{flex:1;padding:0 6px;font-size:13px}
@@ -81,7 +81,7 @@ footer a{color:var(--g);font-weight:600;text-decoration:none}
 </style></head><body>
 <header><div class="w"><a class="logo" href="#top" aria-label="Forma Verde"><i></i><b>FORMA VERDE</b></a>
 <nav><a href="#catalog">Каталог</a><a href="#delivery">Доставка</a><a href="#about">О питомнике</a><a href="#contacts">Контакты</a></nav>
-<a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Магазин в Telegram</a></div></header>
+<a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Магазин<span class="lg">&nbsp;в Telegram</span></a></div></header>
 <main id="top">
 <div class="w hero">
  <div><h1>Редкие комнатные растения из Китая и свои — с бережной доставкой по всей России</h1>
