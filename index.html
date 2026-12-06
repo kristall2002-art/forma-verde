@@ -151,4 +151,5 @@ footer a{color:var(--g);font-weight:600;text-decoration:none}
 document.querySelectorAll('.seg button').forEach(function(b){b.onclick=function(){var f=b.dataset.f;document.querySelectorAll('.seg button').forEach(function(x){x.classList.toggle('on',x===b);});
 document.querySelectorAll('#grid .card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.src===f);});};});
 </script>
+<script>/* счётчик посещений для ежедневного отчёта: без cookies и личных данных, случайная метка браузера (тема «Forma Verde», 06.12.2026) */(function(){try{var k='fv_vid',v=localStorage.getItem(k);if(!v){v=Math.random().toString(36).slice(2,12);localStorage.setItem(k,v);}new Image().src='https://cal.vseti-site.ru/fv-ev/a.gif?p=site&s='+('web')+'&a='+(0)+'&v='+v+'&r='+Date.now();}catch(e){}})();</script>
 </body></html>
