@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Forma Verde — питомник комнатных растений · редкий импорт и свои растения</title>
+<meta name="description" content="Питомник комнатных растений Forma Verde в Петербурге: редкие алоказии из Китая и свои растения. Бережная доставка по всей России, заказ и оплата в Telegram.">
+<link rel="icon" href="img/fv-logo-192.png">
+<style>
+@font-face{font-family:Corm;src:url(f/CormorantGaramond.woff2) format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:Golos;src:url(f/GolosText.woff2) format('woff2');font-weight:400 900;font-display:swap}
+:root{--bg:#faf7f0;--card:#fff;--ink:#23271f;--mut:#80837a;--g:#2f4a3a;--line:#ebe6db;--sage:#eff0e8;--photo:#f2efe7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Golos,system-ui,sans-serif}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.serif,h1,h2,h3{font-family:Corm,Georgia,serif;font-weight:600;line-height:1.08}
+header{position:sticky;top:0;z-index:10;background:rgba(250,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo i{width:24px;height:34px;background:var(--ink);-webkit-mask:url(img/fv-tree.png) center/contain no-repeat;mask:url(img/fv-tree.png) center/contain no-repeat}
+.logo b{font:500 21px/1 Corm,Georgia,serif;letter-spacing:.16em}
+nav{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
+nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 22px;border-radius:14px;background:var(--g);color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.btn.ghost{background:none;color:var(--g);border:1.5px solid var(--g)}
+header .btn{height:40px;padding:0 16px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(38px,5.4vw,62px)}
+.hero p{color:var(--mut);font-size:18px;margin-top:16px;max-width:520px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .pic{aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--photo)}
+.hero .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.facts{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.facts div{font-size:13.5px;color:var(--mut)}.facts b{display:block;font:600 28px/1 Corm,Georgia,serif;color:var(--ink)}
+section{padding:56px 0}
+h2{font-size:clamp(32px,4vw,44px)}
+.lead{color:var(--mut);margin-top:8px}
+.seg{display:inline-flex;gap:4px;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px}
+.seg button{font:inherit;font-size:14.5px;font-weight:600;color:var(--mut);background:none;border:0;height:38px;padding:0 16px;border-radius:10px;cursor:pointer}
+.seg button.on{background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.card .ph{position:relative;aspect-ratio:3/4;background:var(--photo)}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card.is-sold .ph img{filter:grayscale(.55)}
+.bdg{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+.bdg.sold{background:rgba(30,30,30,.72);color:#fff}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.kind{font-size:13px;color:var(--mut)}
+.card h3{font-size:26px;margin-top:4px}
+.pots{font-size:13.5px;color:var(--mut);margin-top:6px}
+.pr{font-weight:700;font-size:19px;margin:12px 0 14px}
+.card .btn{margin-top:auto;width:100%}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.steps div,.dl div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.steps em{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--sage);color:var(--g);font-weight:700}
+.steps b,.dl b{display:block;font-size:18px;margin:12px 0 4px}
+.steps p,.dl p{color:var(--mut);font-size:15px}
+.dl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.dl b{margin-top:0}
+.note{margin-top:18px;background:var(--sage);border-radius:16px;padding:16px 18px;font-size:15px}
+.about{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px}
+.about img{width:200px;height:200px;border-radius:50%;object-fit:cover}
+.about p{color:#4a4d46;margin-top:12px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:24px}
+.links a{display:grid;grid-template-columns:1fr auto;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.links b{font-size:16px}.links small{grid-column:1;color:var(--mut);font-size:13.5px}
+.links i{grid-row:1/3;grid-column:2;font-style:normal;color:var(--mut);font-size:24px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13.5px;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--g);font-weight:600;text-decoration:none}
+.nb{white-space:nowrap}
+@media (max-width:860px){
+ nav{display:none} header .btn{margin-left:auto}
+ .hero{grid-template-columns:1fr;gap:28px;padding:28px 0 20px} .hero .pic{order:-1;aspect-ratio:4/3.4}
+ .grid{grid-template-columns:1fr 1fr;gap:12px} .card h3{font-size:20px} .card .bd{padding:12px} .pr{font-size:16px} .card .btn{height:40px;font-size:13.5px;padding:0 8px}
+ .steps,.dl{grid-template-columns:1fr} .about{grid-template-columns:1fr;text-align:center;padding:26px 20px;gap:18px} .about img{margin:0 auto;width:150px;height:150px}
+ section{padding:40px 0} .seg{display:flex} .seg button{flex:1;padding:0 6px;font-size:13px}
+}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#top" aria-label="Forma Verde"><i></i><b>FORMA VERDE</b></a>
+<nav><a href="#catalog">Каталог</a><a href="#delivery">Доставка</a><a href="#about">О питомнике</a><a href="#contacts">Контакты</a></nav>
+<a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Магазин в Telegram</a></div></header>
+<main id="top">
+<div class="w hero">
+ <div><h1>Редкие комнатные растения из Китая и свои — с бережной доставкой по всей России</h1>
+ <p>Питомник Forma Verde в Петербурге: коллекционные и вариегатные алоказии, банановые и другие растения. Каждое проходит у нас адаптацию, прежде чем уехать к вам.</p>
+ <div class="cta"><a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Открыть магазин</a><a class="btn ghost" href="#catalog">Смотреть каталог</a></div>
+ <div class="facts"><div><b>20 тыс.</b>подписчиков в Нельзяграме</div><div><b>Вся Россия</b>доставка СДЭК и Почтой</div><div><b>Зимой</b>утепляем посылки</div></div></div>
+ <div class="pic"><img src="img/202_0.jpg" alt="Алоказия Longiloba Albo Variegata"></div>
+</div>
+<section id="catalog"><div class="w"><h2>Каталог</h2><p class="lead">Заказ и оплата — в магазине в Telegram: без переписки, трек-номер придёт сам.</p>
+<div class="seg" role="tablist"><button class="on" data-f="all">Все растения</button><button data-f="imp">Редкий импорт</button><button data-f="own">Свои растения</button></div>
+<div class="grid" id="grid">
+<article class="card" data-src="imp"><div class="ph"><img src="img/202_2.jpg" alt="Алоказия Longiloba Albo Variegata" loading="lazy"><span class="bdg">Редкая</span></div>
+<div class="bd"><div class="kind">Алоказия · импорт из Китая</div><h3>Longiloba Albo Variegata</h3><div class="pots">Горшок Ø 6 см</div><div class="pr">3 500 ₽</div><a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Купить в Telegram</a></div></article>
+<article class="card" data-src="imp"><div class="ph"><img src="img/223_1.jpg" alt="Алоказия Nobilis Albo/Pink Variegated" loading="lazy"><span class="bdg">Новинка</span></div>
+<div class="bd"><div class="kind">Алоказия · импорт из Китая</div><h3>Nobilis Albo/Pink Variegated</h3><div class="pots">Горшок Ø 4 см · Ø 6 см</div><div class="pr">от 3 600 ₽</div><a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Купить в Telegram</a></div></article>
+<article class="card" data-src="imp"><div class="ph"><img src="img/209_2.jpg" alt="Алоказия Venom" loading="lazy"></div>
+<div class="bd"><div class="kind">Алоказия · импорт из Китая</div><h3>Venom</h3><div class="pots">Горшок Ø 4 см · Ø 6 см</div><div class="pr">от 1 680 ₽</div><a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Купить в Telegram</a></div></article>
+<article class="card" data-src="imp"><div class="ph"><img src="img/212_1.jpg" alt="Алоказия Wentii Aurea Variegated" loading="lazy"></div>
+<div class="bd"><div class="kind">Алоказия · импорт из Китая</div><h3>Wentii Aurea Variegated</h3><div class="pots">Горшок Ø 4 см · Ø 6 см</div><div class="pr">от 1 300 ₽</div><a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Купить в Telegram</a></div></article>
+<article class="card" data-src="imp"><div class="ph"><img src="img/217_1.jpg" alt="Вариегатный банан Musa Pink Variegated" loading="lazy"><span class="bdg">Новинка</span></div>
+<div class="bd"><div class="kind">Вариегатный банан · импорт из Китая</div><h3>Musa Pink Variegated</h3><div class="pots">Горшок Ø 6 см</div><div class="pr">1 800 ₽</div><a class="btn" href="https://t.me/formaverde_shop_bot?start=shop">Купить в Telegram</a></div></article>
+<article class="card is-sold" data-src="own"><div class="ph"><img src="img/178_2.jpg" alt="Алоказия Wentii" loading="lazy"><span class="bdg sold">Продано</span></div>
+<div class="bd"><div class="kind">Алоказия · своя</div><h3>Wentii</h3><div class="pots">Горшок Ø 6 см</div><div class="pr">700 ₽</div><a class="btn ghost" href="https://t.me/formaverde_shop_bot?start=shop">Сообщить о поступлении</a></div></article>
+</div></div></section>
+<section><div class="w"><h2>Как заказать</h2><div class="steps">
+<div><em>1</em><b>Выберите</b><p>Растение и размер горшка — в каталоге здесь или в магазине в Telegram.</p></div>
+<div><em>2</em><b>Оплатите</b><p>По СБП или картой прямо в Telegram, без переписки и ожидания ответа.</p></div>
+<div><em>3</em><b>Получите</b><p>Соберём, утеплим и отправим. Трек-номер придёт в чат с ботом.</p></div></div></div></section>
+<section id="delivery"><div class="w"><h2>Доставка</h2><div class="dl">
+<div><b>СДЭК</b><p>До пункта выдачи по всей России, обычно 2–5 дней.</p></div>
+<div><b>Почта России</b><p>В любой город, 5–10 дней.</p></div>
+<div><b>Самовывоз</b><p>В Санкт-Петербурге, по договорённости с Марией.</p></div></div>
+<div class="note">Растения упаковываем так, чтобы они доехали живыми: фиксируем в коробке, в холод утепляем термопакетом и грелкой. Стоимость доставки видна при оформлении заказа.</div></div></section>
+<section id="about"><div class="w"><div class="about"><img src="img/maria.jpg" alt="Мария, основатель питомника Forma Verde">
+<div><h2>О питомнике</h2><p>Мария — основатель питомника Forma Verde. Здесь редкий импорт и свои растения: малышей из лаборатории Мария адаптирует сама, алоказии выращивает из клубней.</p>
+<p>В канале и Нельзяграме — новинки, уход и то, как растения переезжают в новые дома.</p></div></div></div></section>
+<section id="contacts"><div class="w"><h2>Мы на связи</h2><div class="links"><a href="https://t.me/formaverde_shop_bot?start=write" target="_blank" rel="noopener"><b>Написать Марии</b><small>ответит в чате с ботом</small><i>›</i></a><a href="https://t.me/formaverde_shop_bot?start=shop" target="_blank" rel="noopener"><b>Магазин в Telegram</b><small>каталог, корзина и оплата</small><i>›</i></a><a href="https://t.me/mariaformaverde" target="_blank" rel="noopener"><b>Канал Марии</b><small>новинки, уход, жизнь питомника</small><i>›</i></a><a href="https://t.me/mariaformaverde_store" target="_blank" rel="noopener"><b>Каталог в Telegram</b><small>все растения с ценами</small><i>›</i></a><a href="https://www.instagram.com/maria.forma.verde" target="_blank" rel="noopener"><b>Нельзяграм</b><small>видео из питомника</small><i>›</i></a></div></div></section>
+</main>
+<footer><div class="w"><span>© Forma Verde, питомник комнатных растений, Санкт-Петербург</span><span>Демо-версия сайта · сделано в веб-агентстве «Всети» · <a href="https://vseti-site.ru/" target="_blank" rel="noopener">vseti-site.ru</a></span></div></footer>
+<script>
+document.querySelectorAll('.seg button').forEach(function(b){b.onclick=function(){var f=b.dataset.f;document.querySelectorAll('.seg button').forEach(function(x){x.classList.toggle('on',x===b);});
+document.querySelectorAll('#grid .card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.src===f);});};});
+</script>
+</body></html>
